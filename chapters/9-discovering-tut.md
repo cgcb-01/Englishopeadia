@@ -11,8 +11,8 @@ ANS: King Tut had died at a very early age. Thus, his body had been subjected to
 
 [Q] (ii) Howard Carter's investigation was resented.[/Q][br]
 
-ANS: When Howard Carter and his men found the remains of King Tut for the first time, they ran into a problem because the resins that were used during the burial rituals had hardened, cementing Tut to the bottom of the gold coffin. Even by heating it to 149 degrees Fahrenheit for several hours, he could not separate the mummy, so they had to chisel away the consolidated material from beneath the limbs. [br]
-Also, to protect it from thieves, they had to separate the mummy from his adornments, and in the process of doing so, they removed the mummy's head and disconnected almost all the major joints. And this had caused huge tampering with the actual remains of King Tut. This might have destroyed many evidences that could have revealed the mysteries of the life and death of King Tut. So his investigation was resented.[br]
+ANS: When Howard Carter and his men found the remains of King Tut for the first time, they ran into a problem because the resins that were used during the burial rituals had hardened, cementing Tut to the bottom of the gold coffin. He could not separate the mummy from the gold coffin, so he had to chisel away the consolidated material from beneath the limbs. [br]
+Also, to protect it from thieves, they had to separate the mummy from his adornments, and in the process of doing so, they removed the mummy's head and disconnected almost all the major joints. And this had caused huge tampering with the actual remains of King Tut and severely damaged it. Also it might have destroyed many evidences that could have revealed many mysteries of the life and death of King Tut. So his investigation was resented.[br]
 
 [Q] (iii) Carter had to chisel away the solidified remains to raise the King's remains[/Q][br]
 
