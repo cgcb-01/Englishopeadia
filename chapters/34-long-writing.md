@@ -1,4 +1,4 @@
-[Q]1. Describe a quiet, peaceful place.[/Q][br]
+>[Q]1. Describe a journey that began as an ordinary trip but turned into an unforgettable experience.[/Q][br]
 
 > As a human even if we chase success and keep on running at some point of time our heart and our soul stops wanting for a time of peace to rest and feel life. And when we get overburdened by the despondence, success load, and materialistic world, our heart starts seeking Peace and we find it in lap of nature. Where our internet connectivity and reel world end, we get to to see the beauties that heaven poured on us. In search of heaven we forget that heaven actually resides in this earth, it is our incapability that we dont take out our time to recognise the heaven on this earth.
 [br]
@@ -15,3 +15,20 @@
 > After a journey of ten long hours, we finally reached Pelling, and then from there the next day we visited many places, but still today if I recall and remember something prefectly and precisely is that night's road journey. Even if days pass and years, that quiet, and beautiful journey will always remain in a special place in my heart. It was my first visit, my life's first experience, and thats why it was so special, after that I understood that life is more than what we humans think. The beauty of the nature that I had seen and felt that day, will always be a part of the best memories of lifetime.
 
 
+>[Q]Write about an occasion when you had to make an important decision without having enough time to think.[/Q]
+
+>The day was
+>Describe an incident when a misunderstanding between two people was finally cleared up.
+>Write about a day when everything seemed to go wrong, but ended unexpectedly well.
+> I was really very excited that day, because it was the first time that I was going for such a beautiful place and event in Kolkata inorder to represent my school. The year was 2016, and I was in my sixth standard.
+>Describe an experience that taught you the importance of keeping a promise.
+>Write about an occasion when you helped a stranger and later realised that your small act had made a significant difference.
+>Describe an incident during a journey that you will never forget.
+>Write about a time when you were blamed for something you had not done and how the situation was eventually resolved.
+>Describe an occasion when you had to overcome your fear in order to accomplish something.
+>Write about a day when an unexpected visitor changed your plans completely.
+>Describe an experience that made you realise that appearances can be deceptive.
+>Write about an occasion when you lost something valuable and the events that followed.
+>Describe a situation in which teamwork helped you overcome a difficult problem.
+>Write about an occasion when you received unexpected help from someone you barely knew.
+>Write about an incident in which a wrong decision taught you an important lesson.

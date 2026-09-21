@@ -194,10 +194,17 @@ def build_slug_map(metadata):
     return slug_map
 
 
-def build_sidebar(metadata, slug_map, active_id=None):
+def build_sidebar(metadata, slug_map, active_id=None, available_ids=None):
+    """
+    Build the sidebar nav.
+    - If `available_ids` is given, entries NOT in it are rendered as disabled
+      spans (no href) with a '(soon)' badge.
+    - If `available_ids` is None, everything is a normal link (old behaviour).
+    """
     sections = {"11": [], "12": [], "all": []}
     for item in metadata.values():
         sections.setdefault(item["class"], []).append(item)
+
     html = ""
     labels = {"11": "Class 11", "12": "Class 12", "all": "All Rounder"}
     for cls in ("11", "12", "all"):
@@ -209,13 +216,72 @@ def build_sidebar(metadata, slug_map, active_id=None):
             clean_title = re.sub(r"\s*\(\s*\d+\s*pages?\s*\)", "", item["title"], flags=re.I)
             slug = slug_map[item["id"]]
             active = " active" if item["id"] == active_id else ""
-            html += (
-                f'<a class="nav-item{active}" href="{SITE_URL}{slug}/">'
-                f'<span class="nav-icon"><i class="fas fa-feather-alt"></i></span>'
-                f'<span>{clean_title}</span></a>'
-            )
+
+            if available_ids is not None and item["id"] not in available_ids:
+                html += (
+                    f'<span class="nav-item nav-disabled{active}" '
+                    f'title="Coming soon" aria-disabled="true">'
+                    f'<span class="nav-icon"><i class="fas fa-feather-alt"></i></span>'
+                    f'<span>{clean_title} <em style="opacity:.7;font-size:.85em;">(soon)</em></span>'
+                    f'</span>'
+                )
+            else:
+                html += (
+                    f'<a class="nav-item{active}" href="{SITE_URL}{slug}/">'
+                    f'<span class="nav-icon"><i class="fas fa-feather-alt"></i></span>'
+                    f'<span>{clean_title}</span></a>'
+                )
         html += "</div>"
     return html
+
+
+def build_soon_page(item, slug, metadata, slug_map, available_ids):
+    """Build a real, crawlable 'coming soon' page for a chapter whose .md is missing."""
+    clean_title = re.sub(r"\s*\(\s*\d+\s*pages?\s*\)", "", item["title"], flags=re.I)
+    cls_label = "11 & 12" if item["class"] == "all" else item["class"]
+    page_title = f"{clean_title} - CBSE Class {cls_label} English | {SITE_NAME}"
+    description = (
+        f"CBSE Class {cls_label} English: {clean_title} - notes are being prepared. "
+        "Check back soon for summary, important questions with answers, themes and analysis."
+    )
+    canonical = f"{SITE_URL}{slug}/"
+
+    ld_json = json.dumps({
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": page_title,
+        "description": description,
+        "url": canonical,
+        "educationalLevel": f"Class {cls_label}",
+        "about": clean_title,
+        "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE_URL},
+    })
+
+    body = (
+        '<div class="page-header"><h1>' + clean_title + '</h1></div>'
+        '<div class="page-body">'
+        '<p style="font-size:1.05rem;">'
+        'This chapter\'s notes are <strong>coming soon</strong>. '
+        'We are preparing the summary, important questions with answers, '
+        'themes and character analysis.'
+        '</p>'
+        '<p style="margin-top:1rem;">'
+        'In the meantime, explore other chapters from the menu, or check back later.'
+        '</p>'
+        '</div>'
+    )
+
+    return page_shell(
+        title=page_title,
+        description=description,
+        canonical=canonical,
+        content_html=body,
+        sidebar_html=build_sidebar(
+            metadata, slug_map, active_id=item["id"], available_ids=available_ids
+        ),
+        ld_json=ld_json,
+        h1=clean_title,
+    )
 
 
 def main():
@@ -231,16 +297,36 @@ def main():
         if src.exists():
             shutil.copy(src, DIST / fname)
 
-    sitemap_urls = [f"  <url>\n    <loc>{SITE_URL}</loc>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>"]
+    sitemap_urls = [
+        f"  <url>\n    <loc>{SITE_URL}</loc>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>"
+    ]
 
     slug_map = build_slug_map(metadata)
 
+    # ---- Pass 1: figure out which chapters actually exist on disk ----
+    available_ids = set()
+    for item_id, item in metadata.items():
+        md_path = CHAPTERS_DIR / item["file"]
+        if md_path.exists():
+            available_ids.add(item_id)
+        else:
+            print(f"WARNING: missing {md_path} -> will build 'coming soon' page")
+
+    # ---- Pass 2: build every chapter page (real content OR coming-soon) ----
     for item_id, item in metadata.items():
         slug = slug_map[item_id]
-
         md_path = CHAPTERS_DIR / item["file"]
-        if not md_path.exists():
-            print(f"WARNING: missing {md_path}, skipping")
+
+        if item_id not in available_ids:
+            page_html = build_soon_page(item, slug, metadata, slug_map, available_ids)
+            page_dir = DIST / slug
+            page_dir.mkdir(parents=True, exist_ok=True)
+            (page_dir / "index.html").write_text(page_html, encoding="utf-8")
+
+            sitemap_urls.append(
+                f"  <url>\n    <loc>{SITE_URL}{slug}/</loc>\n"
+                f"    <changefreq>monthly</changefreq>\n    <priority>0.3</priority>\n  </url>"
+            )
             continue
 
         md_text = md_path.read_text(encoding="utf-8")
@@ -269,7 +355,9 @@ def main():
             description=description,
             canonical=canonical,
             content_html=f'<div class="page-header"><h1>{clean_title}</h1></div><div class="page-body">{content_html}</div>',
-            sidebar_html=build_sidebar(metadata, slug_map, active_id=item_id),
+            sidebar_html=build_sidebar(
+                metadata, slug_map, active_id=item_id, available_ids=available_ids
+            ),
             ld_json=ld_json,
             h1=clean_title,
         )
@@ -296,7 +384,13 @@ def main():
     for item in metadata.values():
         slug = slug_map[item["id"]]
         clean_title = re.sub(r"\s*\(\s*\d+\s*pages?\s*\)", "", item["title"], flags=re.I)
-        home_content += f'<li><a href="{SITE_URL}{slug}/">{clean_title}</a></li>'
+        if item["id"] in available_ids:
+            home_content += f'<li><a href="{SITE_URL}{slug}/">{clean_title}</a></li>'
+        else:
+            home_content += (
+                f'<li><span style="opacity:.55;">{clean_title} '
+                f'<em style="font-size:.85em;">(coming soon)</em></span></li>'
+            )
     home_content += "</ul></div>"
 
     home_html = page_shell(
@@ -304,7 +398,7 @@ def main():
         description="Free CBSE Class 11 & 12 English study material: chapter summaries, important questions with answers, themes, characters, grammar and writing skills.",
         canonical=SITE_URL,
         content_html=home_content,
-        sidebar_html=build_sidebar(metadata, slug_map),
+        sidebar_html=build_sidebar(metadata, slug_map, available_ids=available_ids),
         ld_json=home_ld,
         h1="Home",
     )
@@ -321,7 +415,8 @@ def main():
     if not (DIST / "robots.txt").exists():
         (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n")
 
-    print(f"Built {len(slug_map)} chapter pages + homepage into {DIST}")
+    print(f"Built {len(available_ids)} real chapter pages + "
+          f"{len(metadata) - len(available_ids)} coming-soon pages + homepage into {DIST}")
 
 
 if __name__ == "__main__":
