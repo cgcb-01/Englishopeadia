@@ -30,6 +30,9 @@ ROOT = Path(__file__).parent
 DIST = ROOT / "dist"
 CHAPTERS_DIR = ROOT / "chapters"
 
+# chapter ids shown first in the "Most searched" line (from keyword research)
+POPULAR_IDS = ["1", "36"]
+
 
 # ---------- slugify (MUST match slugify used anywhere links are built) ----------
 def slugify(title: str) -> str:
@@ -115,7 +118,7 @@ def convert_markdown_to_book_format(html: str) -> str:
 
 
 # ---------- shared page shell ----------
-def page_shell(*, title, description, canonical, content_html, sidebar_html, ld_json, h1=None):
+def page_shell(*, title, description, canonical, content_html, sidebar_html, ld_json, h1=None, keywords=None):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -124,6 +127,7 @@ def page_shell(*, title, description, canonical, content_html, sidebar_html, ld_
     <title>{title}</title>
     <meta name="description" content="{description}" />
     <meta name="robots" content="index, follow" />
+    {('<meta name="keywords" content="' + ', '.join(keywords) + '" />') if keywords else ''}
     <link rel="canonical" href="{canonical}"/>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="{SITE_NAME}" />
@@ -194,54 +198,66 @@ def build_slug_map(metadata):
     return slug_map
 
 
+# ---------- structure shared by sidebar + homepage (driven by metadata "class"/"book") ----------
+STRUCTURE = [
+    ("11", "Class 11", ["Hornbill", "Snapshots", "Grammar & Writing", "Syllabus"]),
+    ("12", "Class 12", ["Flamingo", "Vistas", "Grammar & Writing", "Syllabus"]),
+]
+ALLROUNDER = "Grammar Allrounder"
+
+
+def clean(title):
+    return re.sub(r"\s*\(\s*\d+\s*pages?\s*\)", "", title, flags=re.I)
+
+
+def items_in(metadata, cls, book):
+    return [i for i in metadata.values() if i["class"] == cls and i.get("book") == book]
+
+
 def build_sidebar(metadata, slug_map, active_id=None, available_ids=None):
-    """
-    Build the sidebar nav.
-    - If `available_ids` is given, entries NOT in it are rendered as disabled
-      spans (no href) with a '(soon)' badge.
-    - If `available_ids` is None, everything is a normal link (old behaviour).
-    """
-    sections = {"11": [], "12": [], "all": []}
-    for item in metadata.values():
-        sections.setdefault(item["class"], []).append(item)
+    """Sidebar: Class 11 (Hornbill, Snapshots, Grammar, Syllabus) -> Class 12 -> Allrounder.
+    Entries missing from `available_ids` render as disabled '(soon)' spans."""
+    def entry(item):
+        t = clean(item["title"])
+        active = " active" if item["id"] == active_id else ""
+        icon = '<span class="nav-icon"><i class="fas fa-feather-alt"></i></span>'
+        if available_ids is not None and item["id"] not in available_ids:
+            return (f'<span class="nav-item nav-disabled{active}" title="Coming soon" aria-disabled="true">'
+                    f'{icon}<span>{t} <em style="opacity:.7;font-size:.85em;">(soon)</em></span></span>')
+        return (f'<a class="nav-item{active}" href="{SITE_URL}{slug_map[item["id"]]}/">'
+                f'{icon}<span>{t}</span></a>')
 
     html = ""
-    labels = {"11": "Class 11", "12": "Class 12", "all": "All Rounder"}
-    for cls in ("11", "12", "all"):
-        items = sections.get(cls, [])
-        if not items:
-            continue
-        html += f'<div class="nav-section"><div class="nav-section-title">{labels[cls]}</div>'
-        for item in items:
-            clean_title = re.sub(r"\s*\(\s*\d+\s*pages?\s*\)", "", item["title"], flags=re.I)
-            slug = slug_map[item["id"]]
-            active = " active" if item["id"] == active_id else ""
-
-            if available_ids is not None and item["id"] not in available_ids:
-                html += (
-                    f'<span class="nav-item nav-disabled{active}" '
-                    f'title="Coming soon" aria-disabled="true">'
-                    f'<span class="nav-icon"><i class="fas fa-feather-alt"></i></span>'
-                    f'<span>{clean_title} <em style="opacity:.7;font-size:.85em;">(soon)</em></span>'
-                    f'</span>'
-                )
-            else:
-                html += (
-                    f'<a class="nav-item{active}" href="{SITE_URL}{slug}/">'
-                    f'<span class="nav-icon"><i class="fas fa-feather-alt"></i></span>'
-                    f'<span>{clean_title}</span></a>'
-                )
+    for cls, label, books in STRUCTURE:
+        html += f'<div class="nav-section"><div class="nav-section-title">{label}</div>'
+        for book in books:
+            items = items_in(metadata, cls, book)
+            if not items:
+                continue
+            html += f'<div class="nav-group"><div class="nav-book-title">{book.replace("&", "&amp;")}</div>'
+            html += "".join(entry(i) for i in items) + "</div>"
         html += "</div>"
+    allr = items_in(metadata, "all", ALLROUNDER)
+    if allr:
+        html += ('<div class="nav-section"><div class="nav-section-title">Class 11 &amp; 12</div>'
+                 f'<div class="nav-group"><div class="nav-book-title">{ALLROUNDER}</div>'
+                 + "".join(entry(i) for i in allr) + "</div></div>")
     return html
+
+
+def book_label(item):
+    """Literature books go into titles/descriptions: 'Class 12 English Flamingo' is a searched phrase."""
+    return item.get("book", "") if item.get("section") == "Literature" else ""
 
 
 def build_soon_page(item, slug, metadata, slug_map, available_ids):
     """Build a real, crawlable 'coming soon' page for a chapter whose .md is missing."""
     clean_title = re.sub(r"\s*\(\s*\d+\s*pages?\s*\)", "", item["title"], flags=re.I)
     cls_label = "11 & 12" if item["class"] == "all" else item["class"]
-    page_title = f"{clean_title} - CBSE Class {cls_label} English | {SITE_NAME}"
+    bk = book_label(item)
+    page_title = f"{clean_title} - CBSE Class {cls_label} English {bk} | {SITE_NAME}".replace("  ", " ")
     description = (
-        f"CBSE Class {cls_label} English: {clean_title} - notes are being prepared. "
+        f"CBSE Class {cls_label} English {bk}: {clean_title} - notes are being prepared. "
         "Check back soon for summary, important questions with answers, themes and analysis."
     )
     canonical = f"{SITE_URL}{slug}/"
@@ -335,8 +351,9 @@ def main():
 
         clean_title = re.sub(r"\s*\(\s*\d+\s*pages?\s*\)", "", item["title"], flags=re.I)
         cls_label = "11 & 12" if item["class"] == "all" else item["class"]
-        page_title = f"{clean_title} - CBSE Class {cls_label} English | {SITE_NAME}"
-        description = f"CBSE Class {cls_label} English: {clean_title} - summary, important questions with answers, themes and analysis. Free notes."
+        bk = book_label(item)
+        page_title = f"{clean_title} - CBSE Class {cls_label} English {bk} | {SITE_NAME}".replace("  ", " ")
+        description = f"CBSE Class {cls_label} English {bk}: {clean_title} - summary, important questions with answers, themes and analysis. Free notes.".replace("  ", " ")
         canonical = f"{SITE_URL}{slug}/"
 
         ld_json = json.dumps({
@@ -360,6 +377,7 @@ def main():
             ),
             ld_json=ld_json,
             h1=clean_title,
+            keywords=item.get("keywords"),
         )
 
         page_dir = DIST / slug
@@ -378,20 +396,43 @@ def main():
         "url": SITE_URL,
         "description": "Free CBSE Class 11 & 12 English chapter summaries, important questions with answers, grammar and writing skills notes.",
     })
-    home_content = '<div class="page-header"><h1>CBSE English Complete — Class 11 &amp; 12</h1></div><div class="page-body">'
-    home_content += "<p>Browse chapter summaries, important questions with answers, grammar notes and writing-skills guides for CBSE Class 11 &amp; 12 English. Pick a topic from the menu.</p>"
-    home_content += "<ul style='margin-top:1.5rem;'>"
-    for item in metadata.values():
-        slug = slug_map[item["id"]]
-        clean_title = re.sub(r"\s*\(\s*\d+\s*pages?\s*\)", "", item["title"], flags=re.I)
+    def li(item):
+        t = clean(item["title"])
         if item["id"] in available_ids:
-            home_content += f'<li><a href="{SITE_URL}{slug}/">{clean_title}</a></li>'
-        else:
-            home_content += (
-                f'<li><span style="opacity:.55;">{clean_title} '
-                f'<em style="font-size:.85em;">(coming soon)</em></span></li>'
-            )
-    home_content += "</ul></div>"
+            return f'<li><a href="{SITE_URL}{slug_map[item["id"]]}/">{t}</a></li>'
+        return f'<li><span style="opacity:.55;">{t} <em style="font-size:.85em;">(coming soon)</em></span></li>'
+
+    def block(cls, book, anchor=True):
+        items = items_in(metadata, cls, book)
+        if not items:
+            return ""
+        aid = f' id="class-{cls}-{slugify(book)}"' if anchor else ""
+        return f'<h3 class="home-book"{aid}>{book.replace("&", "&amp;")}</h3><ul class="home-list">' + "".join(li(i) for i in items) + "</ul>"
+
+    def split(left, right):
+        return f'<div class="col-split-wrap"><div class="col-left">{left}</div><div class="col-right">{right}</div></div>'
+
+    popular = [(i, metadata[i]) for i in POPULAR_IDS if i in metadata and i in available_ids]
+    home_content = '<div class="page-header"><h1>CBSE English Notes — Class 11 &amp; 12</h1></div><div class="page-body">'
+    home_content += "<p>Chapter summaries, themes, characters, important questions with answers, grammar and writing formats. Class 11 first, then Class 12.</p>"
+    home_content += '<p class="home-popular"><strong>Most searched:</strong> ' + " | ".join(
+        [f'<a href="{SITE_URL}{slug_map[i]}/">{clean(m["title"])}</a>' for i, m in popular]
+        + ['<a href="#class-12-flamingo">Class 12 English Flamingo</a>', '<a href="#class-12-vistas">Class 12 English Vistas</a>']
+    ) + '</p>'
+
+    home_content += '<div class="book-section-heading">Literature by Book</div>'
+    left = '<h2 class="home-class">Class 11</h2>' + "".join(block("11", b) for b in ("Hornbill", "Snapshots", "Syllabus"))
+    right = '<h2 class="home-class">Class 12</h2>' + "".join(block("12", b) for b in ("Flamingo", "Vistas", "Syllabus"))
+    home_content += split(left, right)
+
+    home_content += '<div class="book-section-heading">Grammar &amp; Writing Skills</div>'
+    home_content += split(
+        '<h2 class="home-class">Class 11</h2>' + block("11", "Grammar & Writing", False),
+        '<h2 class="home-class">Class 12</h2>' + block("12", "Grammar & Writing", False),
+    )
+
+    home_content += '<div class="book-section-heading">Grammar Allrounder (Class 11 &amp; 12)</div>'
+    home_content += '<ul class="home-list home-list-wide">' + "".join(li(i) for i in items_in(metadata, "all", ALLROUNDER)) + "</ul></div>"
 
     home_html = page_shell(
         title=f"CBSE Class 11 & 12 English Notes, Summaries & Answers | {SITE_NAME}",

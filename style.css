@@ -500,7 +500,3 @@ body {
     .home-list-wide { columns: 1; }
     .col-split-wrap .col-right { margin-top: 1.25rem; }
 }
-
-/* coming-soon chapters: same look, dead link */
-.nav-item.nav-disabled { opacity: 0.5; cursor: not-allowed; }
-.nav-item.nav-disabled:hover { background: transparent; color: rgba(255, 255, 255, 0.7); }
