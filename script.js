@@ -65,8 +65,7 @@ function renderHome() {
   $('#contentArea').innerHTML = `
     <div class="page-header"><h1>CBSE English Notes — Class 11 &amp; 12</h1></div>
     <div class="page-body">
-      <p>Get all CBSE English class 11 and 12 notes, Summaries, Theme, Explanation, Important Questions with Answers, Ncert Solutions,Previous Year Questions, Cbse marking scheme, Writing skills, formats and more</p>
-      <p class="home-popular">
+      <p>Chapter summaries, themes, characters, important questions with answers, grammar and writing formats. </p>
       ${split('<h2 class="home-class">Class 11</h2>' + ['Hornbill','Snapshots','Syllabus'].map(b => block('11', b)).join(''),
               '<h2 class="home-class">Class 12</h2>' + ['Flamingo','Vistas','Syllabus'].map(b => block('12', b)).join(''))}
       <div class="book-section-heading">Grammar &amp; Writing Skills</div>
@@ -173,11 +172,29 @@ $('#closeSidebar').addEventListener('click', closeSidebar);
 $('#sidebarOverlay').addEventListener('click', closeSidebar);
 $('#sidebarSearch').addEventListener('input', e => filterSidebar(e.target.value));
 
-fetch('./metadata.json').then(r => r.json()).then(async j => {
-    META = j;
+function showError(msg) {
+  $('#contentArea').innerHTML = `<div style="padding:40px;font-weight:700;line-height:1.6;">${msg}</div>`;
+}
+(async () => {
+  let data;
+  try {
+    const r = await fetch('./metadata.json');
+    if (!r.ok) throw new Error(`metadata.json not found (HTTP ${r.status}). Is it in the same folder as index.html and committed to GitHub?`);
+    data = await r.json();
+  } catch (e) {
+    const hint = location.protocol === 'file:'
+      ? 'You opened index.html directly from your disk. Browsers block that. Run <code>python3 -m http.server</code> in the folder and open http://localhost:8000, or use the GitHub Pages link.'
+      : esc(e.message);
+    return showError('Could not load metadata.json.<br>' + hint);
+  }
+  META = data;
+  try {
     // a chapter is "available" only if its .md file really exists
     await Promise.all(Object.values(META).map(i =>
       fetch(CHAPTERS_DIR + i.file, { method: 'HEAD' }).then(r => { if (r.ok) AVAIL.add(i.id); }).catch(() => {})));
     route();
-  })
-  .catch(() => { $('#contentArea').innerHTML = '<div style="padding:40px;font-weight:700;">Could not load metadata.json</div>'; });
+  } catch (e) {
+    console.error(e);
+    showError('metadata.json loaded, but the page failed to render:<br>' + esc(e.message));
+  }
+})();
