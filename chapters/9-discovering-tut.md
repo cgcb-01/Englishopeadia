@@ -26,6 +26,8 @@ ANS: During the time of ancient Egypt, the royals used to think or hope that the
 
 ANS: King Tut wanted to restore and bring back the old principles and practices and traditions as followed by Amun. He was inspired by him and thus changed his name to Tutankhamun, which means a living image of Amun.[br]
 
+[[split]]
+
 [Q]QUESTION 2:[br] (i) List the deeds that led Ray Johnson to describe Akhenaten as wacky[/Q][br]
 
 ANS: Akhenaten promoted the worship of Aten, and changed his name to Akhenaten, which means the servant of Aten. He then shifted the religious capital from Thebes to Akhetaten. Not only this, he had also attacked a major god, Amun, smashed his images, and closed his temples. All these activities were something unusual, horrific, and absurd. And that is why he said that "Akhenaten went a little wacky".[br]
@@ -94,6 +96,8 @@ ANS: He was lavished with glittering goods, precious golden collars, inlaid neck
 [Q]10. What problem did Carter encounter when he first found the body of King Tut?[/Q][br]
 
 ANS: When Carter first found the body of King Tut, the ritual resins used during the burial had hardened, cementing Tut to the bottom of the gold coffin, and even after applying a good amount of force, he could not separate the body of Tut from the coffin.[br]
+
+[[split]]
 
 [Q]11. "No amount of legitimate force could move them." What steps did Carter take to separate the body of Tut from the coffin?[/Q][br]
 
@@ -231,6 +235,8 @@ a) Tut's untimely death in his late teens[br]
 b) The pharaoh's curse[br]
 c) The location of Tut's missing ribs[br]
 d) Death or misfortune falling upon those who disturbed the pharaoh[br]
+
+[[split]]
 
 [Q]Q14. Zahi Hawass was:[/Q][br]
 
