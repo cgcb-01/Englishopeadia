@@ -462,3 +462,45 @@ body {
         gap: 1rem;
     }
 }
+
+/* ===== GROUPED SIDEBAR + HOMEPAGE (book layout) ===== */
+.nav-group { margin-bottom: 6px; }
+.nav-book-title {
+    padding: 8px 20px 4px 24px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.3px;
+}
+.nav-section + .nav-section { margin-top: 10px; border-top: 1px solid rgba(255,255,255,0.08); }
+.nav-section-title { font-size: 13px; color: #fff; }
+
+.home-class {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+}
+.home-book {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 900;
+    margin: 1.4rem 0 0.4rem;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #000;
+}
+.home-list { list-style: none; padding-left: 0 !important; margin-bottom: 0.5rem !important; }
+.home-list li { padding: 3px 0; font-weight: 600; }
+.home-list a { color: #000; text-decoration: underline; }
+.home-list a:hover { background: #000; color: #fff; text-decoration: none; }
+.home-list-wide { columns: 2; column-gap: 3rem; }
+.home-popular { margin: 1rem 0 0.5rem; }
+.home-popular a { color: #000; text-decoration: underline; }
+@media (max-width: 600px) {
+    .home-list-wide { columns: 1; }
+    .col-split-wrap .col-right { margin-top: 1.25rem; }
+}
+
+/* coming-soon chapters: same look, dead link */
+.nav-item.nav-disabled { opacity: 0.5; cursor: not-allowed; }
+.nav-item.nav-disabled:hover { background: transparent; color: rgba(255, 255, 255, 0.7); }

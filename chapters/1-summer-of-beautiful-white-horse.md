@@ -1,7 +1,7 @@
 **By William Saroyan**
 
-## Theme - "Summer of beautiful white horse"
-The Full story is based on Author and Mourad's experience in riding a horse that Mourad was somehow having, there he shows his dilemma in riding the horse because he knew that Mourad cannot buy the horse so it must have been stolen, also he thought that since they are not selling the horse so it is not considered as stealing, He also writes about how they used to hide the horse and how they used to ride it before sunrise hiding it from the villagers.
+## Theme of "The Summer of beautiful white horse"
+The story is based on Author and Mourad's experience in riding a horse that Mourad was somehow having, there he shows his dilemma in riding the horse because he knew that Mourad cannot buy the horse so it must have been stolen, also he thought that since they are not selling the horse so it is not considered as stealing, He also writes about how they used to hide the horse and how they used to ride it before sunrise hiding it from the villagers.
 
 It also reflects that even when the whole village considers Mourad as a crazy boy, the story shows that he is caring towards animals, he loves them treats them with affection, helps them and also treats their wounds, he has a soft and caring soul, also he takes decision with proper reasoning. 
 
@@ -14,9 +14,31 @@ It also shows that how they maintained their family pride of being honest, and t
 The title is justified because the story is set at a time in summer during authors childhood and revolves around a magnificent, beautiful, white horse that author's cousin Mourad had somehow managed to have it for few days, in the story the author writes about his experience in horse riding how they used ride the horse keeping it a secret from the other family, what dilemma he had before he made his first ride on the horse, their family's pride that they are known for being honest and the reason why they returned the horse.
 
 ## Characters in "Summer of Beautiful White Horse" 
-- **Aram:** The narrator, a young boy who is honest and respectful.
-- **Mourad:** Aram's cousin, adventurous and daring, known for his love of horses.
-- **John Byro:** The farmer who owns the horse, a kind and understanding man.
+- **Aram:** Aram was a nine years old Armenian boy from the Garoghlanian family, at that time his life was full if imaganition and mysterious dream. From the childhood he had always wanted to ride a horse, and on one summer morning his cousing mourad had brought a big white horse and had invited him for a ride. Aram was respectful, innocent boy. And his love and respect for his cousin brother Mourad is potrayed in the story.
+
+- **Mourad:** Mourad is Aram's cousin. He is an adventurous, daring and carefree boy. He is considered a crazy boy by the villagers, but in reality, he has a kind and compassionate heart. He loves animals, treats them with affection, helps them and even takes care of their wounds. He is also intelligent, practical and sensible, as he knows how to take decisions with proper reasoning. He loves his cousin Aram and brings the horse early in the morning so that he can enjoy horse riding with him.
+
+[[split]]
+
+- **John Byro:** He is a farmer and also the owner of that beautiful white horse. He has a good relation with the garoghlanian family because he knew uncle khosrove. He is a kind, understanding and trusting man. He is an Assyrian who learned to speak Armenian because he felt lonely due to the language difference. He has great faith in the honesty and integrity of the Garoghlanian family, which makes him believe that Mourad and Aram could never steal his horse, even when he recognises it.
+
+-**Uncle Khosrove:** An uncle of Aram, known for his furious temper, impatience and irritable nature. He is considered to have a crazy streak because he roars, "It is no harm; pay no attention to it" whenever someone discusses a problem. He lacks sensitivity towards situations and does not show proper judgement or rational thinking. His behaviour makes him quite different from Mourad, who, despite being considered crazy, is caring, sensible and compassionate.
+
+## Ncert Solution
+[Q]1. You will probably agree that this story does not have breathless 
+adventure and exciting action. Then what in your opinion makes it 
+interesting?[/Q]
+
+Ans: The Story rightly shows does not show breathless adventure, but it has many humour and also the experience of the two boys riding a horses, The authors has portrayed how Mourad and Aram used to ride the horse every night hiding from the villagers and how they used to hide it in the morning. It also has humourous elements where the author shows how the horse used to leap when aram used to sit for riding alone, and everytime the horse used to leap on the vineyards, ran a little and then at last it used to through Aram down. These are the reasons that make this story interesting.
+[br]
+
+[[split]]
+
+[Q]2. Did the boys return the horse because they were conscience-stricken 
+or because they were afraid?[/Q]
+
+Ans:  The boys returned the horse because they were conscience-striken. When John Byro saw Aram and Mourad is holdig his horse, he said that the horse looked exactly like his own horse, even after recognising his horse he said that it must be twin of his own horse. He believed in the honesty of the Garoghlanian family and so he did not believed that they had stolen the horse. The belief of John Byro and their family pride of being honest, was the reason behind returning the horse.
+[br] 
 
 ## Important Questions from Summer of beautiful white horse"
 [Q]1. What did Aram saw that he could not believe? [/Q]

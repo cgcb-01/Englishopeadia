@@ -19,26 +19,6 @@ The poet also says that the sea has changed little, inorder to say that the sea 
 
 [br]
 
-2. [Q]"Some twenty — thirty — years later[br]
-She’d laugh at the snapshot. “See Betty[br]
-And Dolly,” she’d say, “and look how they[br]
-Dressed us for the beach.” The sea holiday[br]
-Was her past, mine is her laughter. Both wry[br]
-With the laboured ease of loss."[/Q]
-[br]
-
-ANS: 
-
-3. [Q]"Now she’s been dead nearly as many years[br]
-As that girl lived. And of this circumstance[br]
-There is nothing to say at all.[br]
-Its silence silences." [/Q] 
-[br]
-
-ANS: 
-
-## NCERT-Helping hand
-
 ## Important Questions
 
 [Q]1. Why the word Cardboard is used?[/Q]

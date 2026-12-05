@@ -1,6 +1,6 @@
 ## Let's See Some Example
 
-[C]FORMAL LETTER OF INVITATION[/C] 
+[C]FORMAL INVITATION CARD[/C] 
 [br]
 
 [Q]1. M/s Aggarwal and Sons are opening a new General Store "Super Saver Mart" in Geeta Enclave, ABC Nagar, Delhi. The inauguration ceremony is fixed for Sunday, the 19th June, 2022 at 11:00 a.m. The store will be inaugurated by Mr. Roshan Seth, councillor of the area. Draft an invitation card for the residents in not more than 50 words. Mention day, date, time and other details. [/Q]
@@ -94,11 +94,30 @@
 >Contact : 923154xxxx
 
 [br]
+
+[Q]6. Sita has cleared the National Eligibility cum Entrance Test (NEET).  Her parents, Seema and Rahul Pandey, are hosting a dinner party to celebrate her success. Draft a formal invitation card giving details of date, time and venue in about 50 words. [/Q] [br]
+
+>[C][B]Mr. and Mrs. Rahul Pandey[/B][br]
+>are throwing a [br]Dinner Party[br]
+>to celebrate [br]**the success of their daughter**
+> [B]Sita[/B][br]
+>in clearing the NEET Exam.[br]
+>The event is on[br]
+>25th September, 2025, Sunday[br]
+>From 7 PM[br]
+>at their residence [br]Gayatri Bhavan, Sector 29, Delhi[br]
+>You and your family [br] are cordially invited[/C]
+>[B]R.S.V.P[/B][br]
+>Riya[br]
+>Contact : 923154xxxx
+[br]
+
 [B]NOTE:[/B] [br]
 When You are Inviting an Eminent person or a particular individual, It would not be a card format but a formal Letter. We will see it next.
 [br]
+[C][B] Formal Invitation Letter Format[/B][/C]
 
-[Q]6. Write a formal invitation letter inviting Shri Saras Rathore, the Education Minister to be the chief guest at your high school's annual day celebrations. Include details of the event such as date and time, cultural events, etc. You are Savitri/Saurabh Trehan, Principal, Tyagraj Public School, Surya Nagar.[/Q]
+[Q]7. Write a formal invitation letter inviting Shri Saras Rathore, the Education Minister to be the chief guest at your high school's annual day celebrations. Include details of the event such as date and time, cultural events, etc. You are Savitri/Saurabh Trehan, Principal, Tyagraj Public School, Surya Nagar.[/Q]
 
 >Tyagraj public School[br]
 >Surya Nagar, Sector 6[br]
@@ -120,7 +139,7 @@ When You are Inviting an Eminent person or a particular individual, It would not
 >[br]Tyagraj public School, Surya Nagar
 
 
-[Q]7. Draft an invitation card inviting friends to an exhibition-cum-sale of hand painted wooden trays and bowls. Include necessary details regarding the event. You are Anita/Anil. [/Q]
+[Q]8. Draft an invitation card inviting friends to an exhibition-cum-sale of hand painted wooden trays and bowls. Include necessary details regarding the event. You are Anita/Anil. [/Q]
 
 >[C][B]Miss Anita Saha And the Staffs[/B] [br] of[br]Ananda Kalyani Store[br]
 >requests your benign presence[br]
@@ -135,7 +154,7 @@ When You are Inviting an Eminent person or a particular individual, It would not
 >Contact: 938xxxxxxx
 
 
-[Q]8. You are the President, Literary Society of Hans Public School, Railpura. Draft a formal invite to the renowned author Ms. Savita Patil, requesting her to conduct a workshop on Creative Writing in your school. Invent necessary details. You are Anita/Amit. [/Q] [br]
+[Q]9. You are the President, Literary Society of Hans Public School, Railpura. Draft a formal invite to the renowned author Ms. Savita Patil, requesting her to conduct a workshop on Creative Writing in your school. Invent necessary details. You are Anita/Amit. [/Q] [br]
 
 >Literary Society[br]
 >Hans Public School[br]
@@ -156,7 +175,7 @@ When You are Inviting an Eminent person or a particular individual, It would not
 >[br]President
 >[br]Literary Society, Hans Public School, Railpur
 
-[Q]9. You are Arushi/Anand, Secretary of the Fashion Design Club in your school. Create a formal letter of invitation, inviting renowned designer Piyusha Bahl as chief guest to the fashion show, conceptualized and choreographed by the students themselves. Invent necessary details.[/Q]
+[Q]10. You are Arushi/Anand, Secretary of the Fashion Design Club in your school. Create a formal letter of invitation, inviting renowned designer Piyusha Bahl as chief guest to the fashion show, conceptualized and choreographed by the students themselves. Invent necessary details.[/Q]
 
 >Fashion Design Club[br]
 >ABC High School[br]
@@ -176,22 +195,6 @@ When You are Inviting an Eminent person or a particular individual, It would not
 >[br]Anita
 >[br]President
 >[br]Literary Society, Hans Public School, Railpur
-
-[Q]10. Sita has cleared the National Eligibility cum Entrance Test (NEET).  Her parents, Seema and Rahul Pandey, are hosting a dinner party to celebrate her success. Draft a formal invitation card giving details of date, time and venue in about 50 words. [/Q] [br]
-
->[C][B]Mr. and Mrs. Rahul Pandey[/B][br]
->are throwing a [br]Dinner Party[br]
->to celebrate [br]**the success of their daughter**
-> [B]Sita[/B][br]
->in clearing the NEET Exam.[br]
->The event is on[br]
->25th September, 2025, Sunday[br]
->From 7 PM[br]
->at their residence [br]Gayatri Bhavan, Sector 29, Delhi[br]
->You and your family [br] are cordially invited[/C]
->[B]R.S.V.P[/B][br]
->Riya[br]
->Contact : 923154xxxx
 
 [Q]11. You are Priyanka/Piyush. Mr. and Mrs. Kapoor invited you to the marriage ceremony of their daughter, Sania, on 20
 th June, 2022 at  7:00 p.m. at their residence, Press Nagar, Indore. Draft a reply in about 50 words accepting the invitation.[/Q]
