@@ -1,7 +1,9 @@
 name: Build and Deploy to GitHub Pages
 
 on:
-  workflow_dispatch: {}
+  push:
+    branches: ["main"]      # runs on every commit pushed to main
+  workflow_dispatch: {}     # keeps the manual "Run workflow" button
 
 permissions:
   contents: read
