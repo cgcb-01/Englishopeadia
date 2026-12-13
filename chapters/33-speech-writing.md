@@ -1,6 +1,6 @@
 **Writing Skills: Speech Writing**
 
->[C][B]Marking Scheme[/C][B][br]
+>[C][B]Marking Scheme[/B][/C]
 >Your Speech should have the following points. Marks are given to these, if you have it get marks else no marks:[br]
 >1. It must have a title[br]
 >2. Salutation to grace the audience and indroduction of yours[br]
@@ -18,11 +18,13 @@
 5. First try to visualise what you want to say, connect the dots form a real view and then start writing[br]
 6. Read more and write even more[br]
 
+# Examples:
+
 [Q]Question 1:-[br]
 Mobile phones of today is no longer a mere means of communication. Music Lovers are so gloved to it that they dont pay attention even to the traffic while crossing the roads. This leads to accidets sometimes even fatal ones. Write a speech in 150-200 words to be delivered in the morning assembly advising the students to be careful in the use of this. Imagine you are the principal of your school.[/Q]
 [br]
 
-Ans: [C][B]Mobile Phones and its connection to increase in Road accidents[/B][/C][br]
+Ans:[C][B]Mobile Phones and its connection to increase in Road accidents[/B][/C][br]
 A very good afternoon to my beloved students O welcome you all in this event 'Era of Mobile phones and technology", And before the commencement of this beautiful event I as your pricipal is being requested to share some words, and you as my beloved student, even if you dont like this interruption you have to hear me, and this process will continue. Anyway today I promise that I will be really very quick as today event is going to very interesting and entertaining and your principal is also very much awaited for this. [br]
 
 So students , in todays time you no longer use your phones to call someone right, even your phone call usage is not even 1 percent of the total usage. And that is normal as now mobile phones have games, music, shows, dramas, movies, everything. You get all of these in one. And I would not say standing in this generation that dont use your phones, rather you should use in a balanced way, take the good out of it. But thats a different thing todays concern is something bigger. I have see many of your generation, they are walking and crossing the road, waiting for a bus on the roadside, and also side by side they are deeply immersed in their mobile phones.[br]
@@ -39,5 +41,4 @@ A very good afternoon to all my beloved juniors and my dear friends. Also I woul
 Now we all know that reversing what already has happened is difficult but prevention is relatively easy. We may not be able to educate those wo are already illeterate, but we may try to educate those small childrens from the underpriveleged areas who dont ven receive the light of education. You dont necessarily need to teach highly difficult scientific concepts, but the very basic education that every person should have. They should know how to write their own names, how to read and how to convey their thoughts on paper. And i believe that standing in this generation it is no longer a privelage but a basic right that they are being left out of.[br]
 So on this republic day the school has decided to start a literacy drive campaign on every saturday for these childrens and in this mission we need your help. And I hope that you all will come together to share a little part of your education and lit a candle of happiness and education among those small childrens whose lives had always been in darkness.[br]
 With this positive hope I would like to conclude my speech. The details of the campaign will be shared later. Thank you all and have very good day.[br]
-
 

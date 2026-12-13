@@ -1,9 +1,12 @@
 **Writing Skills: Advertisements**
 
 Advertisements can be categorically divided mainly into few groups: [br]
-1. Sale/Purchase      2. Situation Vacant / Wanted [br]
-3. To let             4. Tours and Travels[br]
-5. Missing            6. Lost/Found[br]
+1. Sale/Purchase[br]
+2. Situation Vacant / Wanted [br]
+3. To let[br]
+4. Tours and Travels[br]
+5. Missing[br]        
+6. Lost/Found[br]
 7. Wanted/Required
 
 ## Type 1: Sale/Purchase
