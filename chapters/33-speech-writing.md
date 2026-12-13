@@ -1,8 +1,19 @@
-# Writing Tips:
+**Writing Skills: Speech Writing**
 
-1. Listen to few good speakers and knowledge of how they speak interactively
-2. Your speech should be engaging to the audience, try to engage the listeners
-3. Dont use very very difficult words, use simple clear english that listeners can easily understand
+>[C][B]Marking Scheme[/C][B][br]
+>Your Speech should have the following points. Marks are given to these, if you have it get marks else no marks:[br]
+>1. It must have a title[br]
+>2. Salutation to grace the audience and indroduction of yours[br]
+>3. Introduce the topic[br]
+>4. Say about the problems or on the topics, discuss about it[br]
+>5. Give a short conclusion[br]
+>6. End with a salutation or thank you[br]
+
+# Writing Tips for writing good Speech:
+
+1. Listen to few good speakers and gain knowledge of how they speak interactively.
+2. Your speech should be engaging to the audience, try to engage the listeners. They must not feel bore. Say realistic things dont overstuff with too good things and unrealistic dos and donts, that looks too fake
+3. Dont use very very difficult words, use simple clear english that listeners can easily understand.
 4. Try to tell your speech by communicating and using varying tone, your writing should depict the tone well.
 
 [Q]Question 1:-[br]
