@@ -97,12 +97,13 @@ ANS: He was lavished with glittering goods, precious golden collars, inlaid neck
 
 ANS: When Carter first found the body of King Tut, the ritual resins used during the burial had hardened, cementing Tut to the bottom of the gold coffin, and even after applying a good amount of force, he could not separate the body of Tut from the coffin.[br]
 
-[[split]]
-
 [Q]11. "No amount of legitimate force could move them." What steps did Carter take to separate the body of Tut from the coffin?[/Q][br]
 
 ANS: The ritual resin used during the burial of King Tut had hardened, cementing Tut to the bottom of the gold coffin. As he could not separate the mummy, at first he had kept the mummy for several hours under the sunlight, which had heated it to 149 degrees Fahrenheit. But still he could not separate it.[br]
 And then finally Carter's men chiselled away the consolidated material from beneath the limbs and trunk of the mummy in order to detach the mummy from the coffin.[br]
+
+
+[[split]]
 
 [Q]12. Why do you think the writer said that "Archaeology has changed"? How has it changed?[/Q][br]
 
@@ -236,7 +237,6 @@ b) The pharaoh's curse[br]
 c) The location of Tut's missing ribs[br]
 d) Death or misfortune falling upon those who disturbed the pharaoh[br]
 
-[[split]]
 
 [Q]Q14. Zahi Hawass was:[/Q][br]
 
@@ -258,6 +258,8 @@ a) Gazing at the murals on the walls[br]
 b) Peering at Tut's gilded face[br]
 c) Reading from guidebooks in a whisper[br]
 d) Discussing Tut's death silently with the Guards[br]
+
+[[split]]
 
 [Q]Q17. Which Year King Tut was X-rayed for investigation?[/Q][br]
 
