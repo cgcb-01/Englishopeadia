@@ -1,6 +1,6 @@
 **By Adrienne Rich**
 
-## Understanding the text
+## Line by Line Explanation
 
 [Q]"Aunt Jennifer’s tigers prance across a screen,[br]
 Bright topaz denizens of a world of green."[/Q]
