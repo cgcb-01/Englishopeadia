@@ -45,6 +45,9 @@ def slugify(title: str) -> str:
 
 # ---------- port of the custom [C]/[B]/[U]/[[split]]/blockquote formatting ----------
 def convert_markdown_to_book_format(html: str) -> str:
+    # 1. Build tables FIRST so blockquote/markdown line-breaks don't split them
+    html = _convert_table_blocks(html)
+    # 2. Then inline formatting (also applies inside table cells)
     html = re.sub(r"\[C\](.*?)\[/C\]", r'<div class="qa-center">\1</div>', html, flags=re.S | re.I)
     html = re.sub(r"\[B\](.*?)\[/B\]", r'<span class="qa-standout-bold">\1</span>', html, flags=re.S | re.I)
     html = re.sub(r"\[U\](.*?)\[/U\]", r'<span class="qa-underline">\1</span>', html, flags=re.S | re.I)
@@ -459,6 +462,28 @@ def main():
     print(f"Built {len(available_ids)} real chapter pages + "
           f"{len(metadata) - len(available_ids)} coming-soon pages + homepage into {DIST}")
 
+# ---------- [TABLE]...[/TABLE] -> real <table> (thick bordered) ----------
+def _convert_table_blocks(html: str) -> str:
+    def _build(match):
+        inner = match.group(1)
+        # remove any line breaks / <br> / <p> that markdown added
+        inner = re.sub(r"<br\s*/?>", "", inner, flags=re.I)
+        inner = re.sub(r"</?p[^>]*>", "", inner, flags=re.I)
+        inner = re.sub(r"\s*\n\s*", "", inner)
+
+        rows_html = ""
+        for row in re.findall(r"\[ROW\](.*?)\[/ROW\]", inner, flags=re.S | re.I):
+            cells = ""
+            for kind, cell in re.findall(r"\[(H|C)\](.*?)\[/(?:H|C)\]", row, flags=re.S | re.I):
+                tag = "th" if kind.upper() == "H" else "td"
+                cells += f"<{tag}>{cell.strip()}</{tag}>"
+            if cells:
+                rows_html += f"<tr>{cells}</tr>"
+        if not rows_html:
+            return match.group(0)  # leave as-is if malformed
+        return f'<table class="md-table">{rows_html}</table>'
+
+    return re.sub(r"\[TABLE\](.*?)\[/TABLE\]", _build, html, flags=re.S | re.I)
 
 if __name__ == "__main__":
     main()
