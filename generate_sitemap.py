@@ -7,7 +7,7 @@ IMPORTANT: set SITE_URL to your real domain/GitHub Pages URL first.
 """
 import json
 
-SITE_URL = "https://cgcb-01.github.io/Englishopeadia/"  # <-- change this once you have a domain
+SITE_URL = "https://cgcb-01.github.io/Englishopeadia/"  
 
 def main():
     with open("metadata.json") as f:

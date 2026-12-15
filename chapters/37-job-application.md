@@ -1,0 +1,2 @@
+[Q][U]QUESTION 1:[/U][br]
+You are Anand/ Aarti of 14, Model Town Delhi. You have seen an advertisement. You have seen an advertisement in The Hindu for the post of Chief Chef in a 5 star hotel in New Delhi. Apply with full Biodata [/Q]

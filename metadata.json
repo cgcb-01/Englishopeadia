@@ -352,7 +352,7 @@
   },
   "32": {
     "id": "32",
-    "title": "Poster Writing (10 pages)",
+    "title": "CBSE Poster Writing with Format and Example",
     "class": "11",
     "category": "Class 11 · Grammar & Writing",
     "icon": "fa-poster",
@@ -374,29 +374,29 @@
   },
   "34": {
     "id": "34",
-    "title": "Long Writing: Debate, Narrative, Descriptive",
+    "title": "CBSE Debate Writing - rules, writing tips, format and Examples",
     "class": "11",
     "category": "Class 11 · Grammar & Writing",
     "icon": "fa-pen-fancy",
-    "file": "34-long-writing.md",
+    "file": "34-debate-writing.md",
     "book": "Grammar & Writing",
     "section": "Grammar",
     "column": "Class 11"
   },
   "35": {
     "id": "35",
-    "title": "CBSE: Notice Writing",
+    "title": "CBSE Notice Writing",
     "class": "12",
-    "category": "Class 12 · Grammar & Writing",
+    "category": "Class 11 · Grammar & Writing",
     "icon": "fa-pen-fancy",
     "file": "35-notice-writing.md",
     "book": "Grammar & Writing",
     "section": "Grammar",
-    "column": "Class 12"
+    "column": "Class 11"
   },
   "36": {
     "id": "36",
-    "title": "Formal Invitation Format, Example & Reply (Class 12)",
+    "title": "CBSE Invitation and Reply with Format and Examples",
     "class": "12",
     "category": "Class 12 · Grammar & Writing",
     "icon": "fa-pen-fancy",
@@ -425,7 +425,7 @@
   },
   "38": {
     "id": "38",
-    "title": "Letter to the Editor (7 Examples)",
+    "title": "CBSE Letter to the Editor with Examples",
     "class": "12",
     "category": "Class 12 · Grammar & Writing",
     "icon": "fa-newspaper",
@@ -436,7 +436,7 @@
   },
   "39": {
     "id": "39",
-    "title": "Article Writing (20 Examples)",
+    "title": "CBSE Article Writing with Examples",
     "class": "12",
     "category": "Class 12 · Grammar & Writing",
     "icon": "fa-pen",
@@ -447,7 +447,7 @@
   },
   "40": {
     "id": "40",
-    "title": "Report Writing (20 Examples)",
+    "title": "CBSE Report Writing with Examples",
     "class": "12",
     "category": "Class 12 · Grammar & Writing",
     "icon": "fa-file-alt",
@@ -643,20 +643,9 @@
     "section": "Grammar",
     "column": "Class 11"
   },
-  "58": {
-    "id": "58",
-    "title": "Speech Writing",
-    "class": "12",
-    "category": "Class 12 · Grammar & Writing",
-    "icon": "fa-microphone-alt",
-    "file": "58-speech-writing-class12.md",
-    "book": "Grammar & Writing",
-    "section": "Grammar",
-    "column": "Class 12"
-  },
   "59": {
     "id": "59",
-    "title": "Allrounder: Tenses",
+    "title": "ENGLISH GRAMMAR: Tenses with Exercise and Examples",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-clock",
@@ -667,7 +656,7 @@
   },
   "60": {
     "id": "60",
-    "title": "Allrounder: Preposition",
+    "title": "ENGLISH GRAMMAR: Preposition",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-arrow-right",
@@ -678,7 +667,7 @@
   },
   "61": {
     "id": "61",
-    "title": "Allrounder: Clauses",
+    "title": "ENGLISH GRAMMAR: Clauses",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-code-branch",
@@ -689,7 +678,7 @@
   },
   "62": {
     "id": "62",
-    "title": "Allrounder: Active and Passive Voice",
+    "title": "ENGLISH GRAMMAR: Active and Passive Voice",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-exchange-alt",
@@ -700,7 +689,7 @@
   },
   "63": {
     "id": "63",
-    "title": "Allrounder: Direct and Indirect Speech",
+    "title": "ENGLISH GRAMMAR: Direct and Indirect Speech",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-quote-right",
@@ -711,7 +700,7 @@
   },
   "64": {
     "id": "64",
-    "title": "Allrounder: Transformation of Sentences",
+    "title": "ENGLISH GRAMMAR: Transformation of Sentences",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-arrows-alt-h",
@@ -722,7 +711,7 @@
   },
   "65": {
     "id": "65",
-    "title": "Allrounder: Degree of Comparison",
+    "title": "ENGLISH GRAMMAR: Degree of Comparison",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-sort-amount-up",
@@ -733,7 +722,7 @@
   },
   "66": {
     "id": "66",
-    "title": "Allrounder: Adjectives",
+    "title": "ENGLISH GRAMMAR: Adjectives",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-adjust",
@@ -744,7 +733,7 @@
   },
   "67": {
     "id": "67",
-    "title": "Allrounder: Adverbs",
+    "title": "ENGLISH GRAMMAR: Adverbs",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-adjust",
@@ -755,7 +744,7 @@
   },
   "68": {
     "id": "68",
-    "title": "Allrounder: Nouns",
+    "title": "ENGLISH GRAMMAR: Nouns",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-user",
@@ -766,7 +755,7 @@
   },
   "69": {
     "id": "69",
-    "title": "Allrounder: Pronouns",
+    "title": "ENGLISH GRAMMAR: Pronouns",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-users",
@@ -777,7 +766,7 @@
   },
   "70": {
     "id": "70",
-    "title": "Allrounder: Joining Sentences",
+    "title": "ENGLISH GRAMMAR: Joining of Sentences",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-link",
@@ -788,7 +777,7 @@
   },
   "71": {
     "id": "71",
-    "title": "Allrounder: Narrative Writing",
+    "title": "ICSE: Narrative Writing with Format, Marking and Examples",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-book",
@@ -799,7 +788,7 @@
   },
   "72": {
     "id": "72",
-    "title": "Allrounder: Debate Writing",
+    "title": "ICSE: Debate Writing with Format, Marking and Examples",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-comment",
@@ -810,7 +799,7 @@
   },
   "73": {
     "id": "73",
-    "title": "Allrounder: Descriptive Writing",
+    "title": "ICSE: Descriptive Writing with Format, Marking and Examples",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-pen",
@@ -821,7 +810,7 @@
   },
   "74": {
     "id": "74",
-    "title": "Allrounder: Notice Writing",
+    "title": "ICSE: Notice Writing with Format, Marking and Examples",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-bullhorn",
@@ -832,7 +821,7 @@
   },
   "75": {
     "id": "75",
-    "title": "Allrounder: Email Writing",
+    "title": "ICSE: Email Writing with format, Marking and Examples",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-envelope",
@@ -843,7 +832,7 @@
   },
   "76": {
     "id": "76",
-    "title": "Allrounder: Letter Writing",
+    "title": "ICSE: Letter Writing with Format, Marking and Examples",
     "class": "all",
     "category": "Grammar Allrounder",
     "icon": "fa-pencil-alt",
