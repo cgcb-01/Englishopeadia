@@ -501,19 +501,18 @@ body {
     .col-split-wrap .col-right { margin-top: 1.25rem; }
 }
 .md-table {
-    border-collapse: collapse;
     width: 100%;
-    margin: 1em 0;
-    font-size: 0.95em;
+    border-collapse: collapse;
+    margin: 16px 0;
 }
 .md-table th,
 .md-table td {
-    border: 2px solid #000;      /* bold lines */
-    padding: 6px 10px;
-    text-align: center;          /* every cell centered by default */
-    vertical-align: middle;
+    border: 2px solid #000;
+    padding: 8px 12px;
+    text-align: center;
 }
 .md-table th {
-    border-bottom: 3px solid #000; /* even thicker under header */
-    background: #f5f5f5;
+    border-bottom: 3px solid #000;
+    background-color: #f2f2f2;
+    font-weight: bold;
 }
