@@ -462,11 +462,16 @@ def main():
     print(f"Built {len(available_ids)} real chapter pages + "
           f"{len(metadata) - len(available_ids)} coming-soon pages + homepage into {DIST}")
 
-# ---------- [TABLE]...[/TABLE] -> real <table> (thick bordered) ----------
 def _convert_table_blocks(html: str) -> str:
+    def _inline(s: str) -> str:
+        s = re.sub(r"\[C\](.*?)\[/C\]", r"\1", s, flags=re.S | re.I)   # drop [C] inside cells
+        s = re.sub(r"\[B\](.*?)\[/B\]", r'<span class="qa-standout-bold">\1</span>', s, flags=re.S | re.I)
+        s = re.sub(r"\[U\](.*?)\[/U\]", r'<span class="qa-underline">\1</span>', s, flags=re.S | re.I)
+        s = re.sub(r"\[I\](.*?)\[/I\]", r"<i>\1</i>", s, flags=re.S | re.I)
+        return s
+
     def _build(match):
         inner = match.group(1)
-        # remove any line breaks / <br> / <p> that markdown added
         inner = re.sub(r"<br\s*/?>", "", inner, flags=re.I)
         inner = re.sub(r"</?p[^>]*>", "", inner, flags=re.I)
         inner = re.sub(r"\s*\n\s*", "", inner)
@@ -474,13 +479,14 @@ def _convert_table_blocks(html: str) -> str:
         rows_html = ""
         for row in re.findall(r"\[ROW\](.*?)\[/ROW\]", inner, flags=re.S | re.I):
             cells = ""
-            for kind, cell in re.findall(r"\[(H|C)\](.*?)\[/(?:H|C)\]", row, flags=re.S | re.I):
+            # capture whole [H]...[/H] or [C]...[/C] block — note the opening tag may itself start with [C]
+            for kind, cell in re.findall(r"\[(H|C)\]((?:\[C\].*?\[/C\]|.*?))\[/(?:H|C)\]", row, flags=re.S | re.I):
                 tag = "th" if kind.upper() == "H" else "td"
-                cells += f"<{tag}>{cell.strip()}</{tag}>"
+                cells += f"<{tag}>{_inline(cell.strip())}</{tag}>"
             if cells:
                 rows_html += f"<tr>{cells}</tr>"
         if not rows_html:
-            return match.group(0)  # leave as-is if malformed
+            return match.group(0)
         return f'<table class="md-table">{rows_html}</table>'
 
     return re.sub(r"\[TABLE\](.*?)\[/TABLE\]", _build, html, flags=re.S | re.I)
