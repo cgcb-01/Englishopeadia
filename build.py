@@ -464,14 +464,19 @@ def main():
 
 def _convert_table_blocks(html: str) -> str:
     def _inline(s: str) -> str:
-        s = re.sub(r"\[C\](.*?)\[/C\]", r"\1", s, flags=re.S | re.I)   # drop [C] inside cells
-        s = re.sub(r"\[B\](.*?)\[/B\]", r'<span class="qa-standout-bold">\1</span>', s, flags=re.S | re.I)
-        s = re.sub(r"\[U\](.*?)\[/U\]", r'<span class="qa-underline">\1</span>', s, flags=re.S | re.I)
+        # [C] inside a cell just means "centered" — cell is already centered via CSS, so drop the tag
+        s = re.sub(r"\[C\](.*?)\[/C\]", r"\1", s, flags=re.S | re.I)
+        # [B] -> plain <b> (same font size, just bold)
+        s = re.sub(r"\[B\](.*?)\[/B\]", r"<b>\1</b>", s, flags=re.S | re.I)
+        # [U] -> <u>
+        s = re.sub(r"\[U\](.*?)\[/U\]", r"<u>\1</u>", s, flags=re.S | re.I)
+        # [I] -> <i>
         s = re.sub(r"\[I\](.*?)\[/I\]", r"<i>\1</i>", s, flags=re.S | re.I)
-        return s
+        return s.strip()
 
     def _build(match):
         inner = match.group(1)
+        # strip markdown-added breaks/newlines inside the table block
         inner = re.sub(r"<br\s*/?>", "", inner, flags=re.I)
         inner = re.sub(r"</?p[^>]*>", "", inner, flags=re.I)
         inner = re.sub(r"\s*\n\s*", "", inner)
@@ -479,10 +484,10 @@ def _convert_table_blocks(html: str) -> str:
         rows_html = ""
         for row in re.findall(r"\[ROW\](.*?)\[/ROW\]", inner, flags=re.S | re.I):
             cells = ""
-            # capture whole [H]...[/H] or [C]...[/C] block — note the opening tag may itself start with [C]
-            for kind, cell in re.findall(r"\[(H|C)\]((?:\[C\].*?\[/C\]|.*?))\[/(?:H|C)\]", row, flags=re.S | re.I):
+            # match [H]...[/H] or [C]...[/C] — allow nested [C] inside [H]
+            for kind, cell in re.findall(r"\[(H|C)\]((?:(?!\[/(?:H|C)\]).)*?)\[/(?:H|C)\]", row, flags=re.S | re.I):
                 tag = "th" if kind.upper() == "H" else "td"
-                cells += f"<{tag}>{_inline(cell.strip())}</{tag}>"
+                cells += f"<{tag}>{_inline(cell)}</{tag}>"
             if cells:
                 rows_html += f"<tr>{cells}</tr>"
         if not rows_html:
