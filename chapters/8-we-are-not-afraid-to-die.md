@@ -28,32 +28,32 @@ Practising and improving their seafaring skills in British water.
 
 ## NCERT QUESTIONS:
 
-## REFERENCE QUESTIONS:
+## IMPORTANT QUESTIONS:
 
-1. **When and from where the family set off their sail and why?**
+[Q]1. When and from where the family set off their sail and why?[/Q]
 [br]
 Ans: The family set off their sail in July, 1976 from plymouth, England inorder to duplicate round the world voyage made by Captain James Cook 200 years ago.
 
-2. **Who was their inspiration and where did they practised?**
+[Q]2. Who was their inspiration and where did they practised?[/Q]
 [br]
 Ans: They got their inspiration from Captain James Cook and inorder to duplicate the round the World voyage made by him 200 Years ago they used to practice their Seafaring skills in the British Waters and also in the roughest weather they could find.
 
-3. **Describe their *Wavewalker* and how it was being made and tested?**
+[Q]3. Describe their *Wavewalker* and how it was being made and tested?[/Q]
 [br]
 Ans: Their Sailing Boat *Wavewalker* was a small storm jib of 23 metre, weighing to 30 ton, wooden built and was professionally built, fitted and tested in the roughest weather they could find.
 
-4. **Describe the first part of their Journey and from there they headed towards?**
+[Q]4. Describe the first part of their Journey and from there they headed towards?[/Q]
 [br]
 Ans: In the first part of their journey they sailed down the west coast of Africa to Cape Town.
 And from there they headed towards the East, the Southern Indian Ocean.
 
-5. **How was the weather on January 2 and what destruction it bought to *Wavewalker*?**
+[Q]5. How was the weather on January 2 and what destruction it bought to *Wavewalker*?[/Q]
 6. **Why was the boat sinking?**
 7. How they tried to stop the boat from Sinking? What difficulty they had to face in this process and how they overcomed it?
 8. What injury was encountered by the captain on 2nd January?
 9. What is Mayday Calls? And they were not getting any reply to it?
 10. Why the author thought that they need to find an island nearby and the Wavewalker will not be able to hold any further?
 11. What action was taken by the Captain to protect the Starboard side?
-12. Why the Main mast could not be raised? In replace what he did? Do you think raising of the mast was needed somehow, give reason for your answer.
+12. Why the Main mast could not be raised? In replace what he did? Do you think raising of the mast was needed, give reason for your answer.
 
 13. 

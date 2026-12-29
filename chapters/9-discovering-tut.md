@@ -45,6 +45,7 @@ ANS: Modern forensics has started using many modern technologies like X-rays and
 ANS: There were no CT scan machines during the time of the ancient Egyptians. So none of the mummies had ever been scanned when they were alive. [br]Also, King Tut was one of the first mummies to be scanned using a CT scan machine, thus they said that he is also one of the first to be scanned in death.
 
 ## Important Short Questions:
+
 [Q]1. When was the tomb of the pharaoh discovered and by whom? [/Q]
 [br]
 

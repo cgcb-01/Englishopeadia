@@ -1,1 +1,4 @@
 Content.txt
+/dist/
+/epub_html/
+*.epub
