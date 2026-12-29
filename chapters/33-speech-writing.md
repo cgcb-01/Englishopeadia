@@ -1,4 +1,4 @@
-**Writing Skills: Speech Writing with Writing tips, MArking scheme and format of speech writing for CBSE**
+**Writing Skills: Speech Writing with Topper's Tips, Marking scheme and format of speech writing for CBSE**
 
 >[C][B]Marking Scheme, Format for Speech Writing[/B][/C]
 >Your Speech should have the following points. Marks are given based on their presence in your writings:[br]
