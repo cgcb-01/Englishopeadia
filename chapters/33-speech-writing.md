@@ -1,6 +1,6 @@
-**Writing Skills: Speech Writing**
+**Writing Skills: Speech Writing with Writing tips, MArking scheme and format of speech writing for CBSE**
 
->[C][B]Marking Scheme[/B][/C]
+>[C][B]Marking Scheme, Format for Speech Writing[/B][/C]
 >Your Speech should have the following points. Marks are given based on their presence in your writings:[br]
 >1. It must have a title[br]
 >2. Salutation to grace the audience and indroduction of yours[br]
