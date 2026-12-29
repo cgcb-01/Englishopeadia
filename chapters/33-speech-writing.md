@@ -54,7 +54,7 @@ Now lets quickly check out few things that we must do to take care of our eyes. 
 And here I would like to conclude with a huge Thanks for patiently listening t my words. So friends thats all for today, stay healthy and have a good day. [br]
 
 [Q][U]QUESTION 4:-[/U][br]
-
+In Holi we Indians have a habit of applying colors on strangers with out their consent. As the Head girl of your school. Write a speech of about 150-200 words to be delivered at a morning assembly on the importance of consent before applying colors on strangers. You are Maitri/Mukul.
 [/Q]
 
 Ans:[C][B]Its Holi, Not a Consent to Apply Colors[/B][/C]
